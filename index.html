@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EH Marketing Digital | Diseño Audiovisual y Marketing</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Inter y Playfair Display para detalles elegantes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome para iconos modernos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        ehDark: '#121212',
+                        ehCharcoal: '#1b1b1b',
+                        ehCard: '#222222',
+                        ehBorder: '#333333',
+                        ehAccent: '#f5f5f5',
+                        ehHighlight: '#e2e8f0'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-ehCharcoal text-white font-sans antialiased selection:bg-white selection:text-ehDark overflow-x-hidden">
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN FIJA CON LOGOTIPO SVG FIEL DE EH MARKETING DIGITAL
+    ====================================================================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-ehCharcoal/90 backdrop-blur-md border-b border-ehBorder transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logotipo SVG recreado fielmente -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Inicio EH Marketing Digital">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 320 260" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Círculo exterior interrumpido arriba por la cámara y abajo por las ondas -->
+                            <path d="M 145 36 A 92 92 0 1 0 232 162" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M 218 68 A 92 92 0 0 1 236 145" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                            
+                            <!-- Silueta de cámara fotográfica en la parte superior derecha -->
+                            <path d="M 146 66 C 142 52, 148 44, 162 43 L 168 35 C 171 31, 185 31, 189 35 L 196 42 C 210 43, 217 48, 216 64" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- Lente de la cámara -->
+                            <circle cx="182" cy="59" r="18" stroke="#FFFFFF" stroke-width="4.5"/>
+                            <circle cx="182" cy="59" r="11" fill="#FFFFFF"/>
+                            <path d="M 196 48 A 19 19 0 0 1 195 72" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+
+                            <!-- Letra E estilizada con serifas artísticas -->
+                            <path d="M 88 86 C 108 82, 145 84, 166 88 C 162 94, 152 96, 134 95 C 122 95, 114 96, 112 104 L 106 130 C 122 129, 136 128, 146 125 C 144 133, 136 137, 122 137 L 104 138 L 97 168 C 115 169, 136 167, 152 161 C 148 171, 136 177, 112 177 C 94 177, 80 175, 74 172 C 80 168, 84 162, 87 148 L 98 100 C 100 92, 95 89, 88 86 Z" fill="#FFFFFF"/>
+
+                            <!-- Letra H cursiva/artística conectada -->
+                            <path d="M 164 114 C 170 112, 176 115, 174 124 L 166 150 C 180 146, 196 139, 208 131 L 214 113 C 217 105, 224 104, 227 108 C 224 114, 221 122, 217 136 L 208 166 C 206 173, 211 176, 218 175 C 212 181, 201 182, 196 176 C 194 172, 196 165, 199 154 L 204 140 C 190 148, 175 154, 163 158 L 157 177 C 154 184, 146 185, 143 181 C 147 175, 150 167, 153 155 L 163 123 C 165 118, 163 116, 164 114 Z" fill="#FFFFFF"/>
+
+                            <!-- Trazos ondulados en la base del círculo -->
+                            <path d="M 134 218 Q 152 204, 168 206 Q 174 195, 186 198 Q 194 190, 206 196 Q 216 192, 224 199 Q 233 196, 236 205" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            <!-- Texto "Marketing Digital" abajo a la derecha -->
+                            <text x="152" y="232" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4">Marketing Digital</text>
+                        </svg>
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="text-lg font-bold tracking-tight text-white block leading-none">EH Studio</span>
+                        <span class="text-xs text-gray-400 tracking-widest uppercase">Audiovisual & Marketing</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de navegación (Escritorio) -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Inicio</a>
+                    <a href="#servicios" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Servicios</a>
+                    <a href="#portafolio" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Portafolio</a>
+                    <a href="#herramientas" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Sobre mí</a>
+                    <a href="#contacto" class="px-5 py-2.5 text-sm font-semibold text-ehDark bg-white rounded-full hover:bg-gray-200 transition-all shadow-lg shadow-white/10">
+                        Cotizar Proyecto
+                    </a>
+                </nav>
+
+                <!-- Botón Menú Móvil -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" type="button" class="p-3 rounded-xl text-gray-300 hover:text-white hover:bg-ehCard focus:outline-none" aria-label="Abrir menú">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ehDark border-b border-ehBorder px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-ehCard">Inicio</a>
+            <a href="#servicios" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-ehCard">Servicios</a>
+            <a href="#portafolio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-ehCard">Portafolio</a>
+            <a href="#herramientas" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-ehCard">Sobre mí y Herramientas</a>
+            <a href="#contacto" class="mobile-link block px-4 py-3 mt-2 text-center rounded-xl text-base font-bold bg-white text-ehDark">Contactar Ahora</a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. SECCIÓN HERO IMPACTANTE
+    ====================================================================== -->
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-gradient-to-b from-ehDark via-ehCharcoal to-ehCharcoal">
+        <!-- Elementos decorativos sutiles de fondo -->
+        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-white/[0.03] rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna izquierda: Texto principal -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ehCard border border-ehBorder text-xs sm:text-sm font-medium text-gray-300 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Disponible para proyectos freelance y marcas
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+                        Transformamos tus ideas en <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-gray-400">impacto visual</span> que vende.
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        En <strong class="text-white">EH Marketing Digital</strong>, dirigido por <strong class="text-white">Emiliano Eguiza</strong>, creamos ediciones audiovisuales dinámicas, diseño gráfico de alto nivel y estrategias digitales diseñadas para captar la atención desde el primer segundo.
+                    </p>
+                    
+                    <!-- Botones de llamada a la acción -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#contacto" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-ehDark font-bold text-base hover:bg-gray-200 transition-all flex items-center justify-center gap-2 shadow-xl shadow-white/10">
+                            <span>Empezar mi proyecto</span>
+                            <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-ehCard text-white border border-ehBorder font-semibold text-base hover:border-white/50 hover:bg-[#2a2a2a] transition-all flex items-center justify-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-[#1dbf73]"></span>
+                            <span>Contratar en Fiverr</span>
+                        </a>
+                    </div>
+
+                    <!-- Estadísticas rápidas -->
+                    <div class="grid grid-cols-3 gap-4 pt-10 mt-10 border-t border-ehBorder/70 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">100%</p>
+                            <p class="text-xs sm:text-sm text-gray-400">Entregas a tiempo</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">+4</p>
+                            <p class="text-xs sm:text-sm text-gray-400">Herramientas Pro</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">24/7</p>
+                            <p class="text-xs sm:text-sm text-gray-400">Atención directa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Tarjeta visual destacada con el logotipo oficial -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md bg-ehDark border border-ehBorder rounded-3xl p-8 sm:p-10 shadow-2xl">
+                        <!-- Brillo sutil superior -->
+                        <div class="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent"></div>
+                        
+                        <div class="aspect-square flex flex-col items-center justify-center bg-ehCharcoal rounded-2xl border border-ehBorder/80 p-6">
+                            <!-- Logotipo Grande Oficial -->
+                            <svg viewBox="0 0 320 260" class="w-full max-w-[260px] h-auto drop-shadow-[0_0_25px_rgba(255,255,255,0.08)]" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M 145 36 A 92 92 0 1 0 232 162" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M 218 68 A 92 92 0 0 1 236 145" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M 146 66 C 142 52, 148 44, 162 43 L 168 35 C 171 31, 185 31, 189 35 L 196 42 C 210 43, 217 48, 216 64" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="182" cy="59" r="18" stroke="#FFFFFF" stroke-width="4"/>
+                                <circle cx="182" cy="59" r="11" fill="#FFFFFF"/>
+                                <path d="M 196 48 A 19 19 0 0 1 195 72" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M 88 86 C 108 82, 145 84, 166 88 C 162 94, 152 96, 134 95 C 122 95, 114 96, 112 104 L 106 130 C 122 129, 136 128, 146 125 C 144 133, 136 137, 122 137 L 104 138 L 97 168 C 115 169, 136 167, 152 161 C 148 171, 136 177, 112 177 C 94 177, 80 175, 74 172 C 80 168, 84 162, 87 148 L 98 100 C 100 92, 95 89, 88 86 Z" fill="#FFFFFF"/>
+                                <path d="M 164 114 C 170 112, 176 115, 174 124 L 166 150 C 180 146, 196 139, 208 131 L 214 113 C 217 105, 224 104, 227 108 C 224 114, 221 122, 217 136 L 208 166 C 206 173, 211 176, 218 175 C 212 181, 201 182, 196 176 C 194 172, 196 165, 199 154 L 204 140 C 190 148, 175 154, 163 158 L 157 177 C 154 184, 146 185, 143 181 C 147 175, 150 167, 153 155 L 163 123 C 165 118, 163 116, 164 114 Z" fill="#FFFFFF"/>
+                                <path d="M 134 218 Q 152 204, 168 206 Q 174 195, 186 198 Q 194 190, 206 196 Q 216 192, 224 199 Q 233 196, 236 205" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                <text x="152" y="232" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4">Marketing Digital</text>
+                            </svg>
+                        </div>
+
+                        <div class="mt-6 flex items-center justify-between text-sm text-gray-400">
+                            <span class="flex items-center gap-2"><i class="fas fa-film text-white"></i> Video & Reels</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-pen-nib text-white"></i> Branding</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-bullhorn text-white"></i> Social Ads</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. SECCIÓN DE SERVICIOS
+    ====================================================================== -->
+    <section id="servicios" class="py-20 lg:py-28 bg-ehDark border-t border-ehBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-gray-400">Nuestras Soluciones</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">Servicios diseñados para hacer crecer tu marca</h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Combinamos estética visual, ritmo audiovisual y estrategia digital para que tu negocio destaque frente a la competencia.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Tarjeta 1: Edición de Video -->
+                <div class="group bg-ehCharcoal border border-ehBorder rounded-3xl p-8 hover:border-white/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-white/10 text-white flex items-center justify-center text-2xl mb-6 group-hover:bg-white group-hover:text-ehDark transition-colors">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Edición Audiovisual Dinámica</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Edición profesional de alto impacto para retener a tu audiencia de principio a fin. Ideal para creadores de contenido, marcas personales y empresas.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Reels, TikToks y YouTube Shorts</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Subtítulos dinámicos y efectos de sonido</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Videos promocionales y para YouTube</li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="selectServiceInForm('Edición de Video (Reels / TikTok / YouTube)')" class="inline-flex items-center gap-2 text-sm font-semibold text-white group-hover:underline">
+                        Solicitar este servicio <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Tarjeta 2: Diseño Gráfico y Branding -->
+                <div class="group bg-ehCharcoal border border-ehBorder rounded-3xl p-8 hover:border-white/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-white/10 text-white flex items-center justify-center text-2xl mb-6 group-hover:bg-white group-hover:text-ehDark transition-colors">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Diseño Gráfico y Branding</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Construimos una identidad visual limpia, moderna y memorable que transmite profesionalismo y confianza en cada plataforma.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Diseño de logotipos e identidad visual</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Miniaturas (Thumbnails) de alto clic</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Flyers, banners y piezas publicitarias</li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="selectServiceInForm('Diseño Gráfico y Branding')" class="inline-flex items-center gap-2 text-sm font-semibold text-white group-hover:underline">
+                        Solicitar este servicio <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Tarjeta 3: Marketing Digital y Redes -->
+                <div class="group bg-ehCharcoal border border-ehBorder rounded-3xl p-8 hover:border-white/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-white/10 text-white flex items-center justify-center text-2xl mb-6 group-hover:bg-white group-hover:text-ehDark transition-colors">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Marketing Digital y Redes</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Potenciamos tu presencia digital con contenido estratégico diseñado para atraer clientes reales y aumentar tu alcance orgánico y pagado.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Carruseles y posts para Instagram/Facebook</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Creativos publicitarios para campañas</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-check text-white text-xs"></i> Optimización visual de perfiles digitales</li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="selectServiceInForm('Marketing Digital y Contenido para Redes')" class="inline-flex items-center gap-2 text-sm font-semibold text-white group-hover:underline">
+                        Solicitar este servicio <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. SECCIÓN DE PORTAFOLIO CON FILTROS Y MODAL INTERACTIVO
+    ====================================================================== -->
+    <section id="portafolio" class="py-20 lg:py-28 bg-ehCharcoal border-t border-ehBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gray-400">Trabajos Destacados</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Nuestro Portafolio Creativo</h2>
+                </div>
+
+                <!-- Botones de filtro por categoría -->
+                <div class="flex flex-wrap gap-2" id="portfolio-filters">
+                    <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-ehDark transition-all">
+                        Todos
+                    </button>
+                    <button data-filter="video" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-ehDark text-gray-300 border border-ehBorder hover:text-white transition-all">
+                        Video
+                    </button>
+                    <button data-filter="diseno" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-ehDark text-gray-300 border border-ehBorder hover:text-white transition-all">
+                        Diseño
+                    </button>
+                    <button data-filter="marketing" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-ehDark text-gray-300 border border-ehBorder hover:text-white transition-all">
+                        Marketing
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cuadrícula de Proyectos (Renderizada dinámicamente por JS) -->
+            <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Los proyectos se inyectan aquí mediante JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. SECCIÓN SOBRE MÍ Y HERRAMIENTAS PROFESIONALES
+    ====================================================================== -->
+    <section id="herramientas" class="py-20 lg:py-28 bg-ehDark border-t border-ehBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Presentación de Emiliano Eguiza -->
+                <div class="lg:col-span-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gray-400">Sobre el Fundador</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-6">
+                        Hola, soy Emiliano Eguiza
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed mb-4">
+                        Soy un apasionado por la creación visual y el contenido digital, fundador de <strong class="text-white">EH Marketing Digital</strong> en Perú.
+                    </p>
+                    <p class="text-gray-400 text-base leading-relaxed mb-8">
+                        Me dedico a ayudar a marcas, emprendedores y creadores a destacar en el mundo digital mediante diseños atractivos y ediciones dinámicas que captan la atención desde el primer segundo. Mi enfoque es claro: comunicación directa, creatividad sin límites y entregas puntuales de máxima calidad.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-3 bg-ehCharcoal border border-ehBorder px-4 py-3 rounded-2xl">
+                            <i class="fas fa-location-dot text-white"></i>
+                            <span class="text-sm text-gray-300">Lima, Perú (Atención Global)</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-ehCharcoal border border-ehBorder px-4 py-3 rounded-2xl">
+                            <i class="fas fa-language text-white"></i>
+                            <span class="text-sm text-gray-300">Español / Inglés</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stack de Herramientas -->
+                <div class="lg:col-span-6">
+                    <div class="bg-ehCharcoal border border-ehBorder rounded-3xl p-6 sm:p-8">
+                        <h3 class="text-xl font-bold text-white mb-2">Herramientas que dominamos</h3>
+                        <p class="text-sm text-gray-400 mb-6">Software profesional para garantizar resultados limpios, modernos y competitivos.</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- CapCut -->
+                            <div class="bg-ehDark border border-ehBorder rounded-2xl p-5 flex items-start gap-4 hover:border-white/30 transition-colors">
+                                <div class="w-12 h-12 rounded-xl bg-white text-ehDark font-black flex items-center justify-center text-lg flex-shrink-0">
+                                    CC
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">CapCut Pro</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Edición ágil, transiciones virales y subtítulos dinámicos para Reels/TikTok.</p>
+                                </div>
+                            </div>
+
+                            <!-- Adobe Premiere -->
+                            <div class="bg-ehDark border border-ehBorder rounded-2xl p-5 flex items-start gap-4 hover:border-white/30 transition-colors">
+                                <div class="w-12 h-12 rounded-xl bg-[#00005b] text-[#9999ff] border border-[#9999ff]/40 font-black flex items-center justify-center text-lg flex-shrink-0">
+                                    Pr
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Adobe Premiere</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Montaje audiovisual profesional, corrección de color y diseño sonoro.</p>
+                                </div>
+                            </div>
+
+                            <!-- Adobe Photoshop -->
+                            <div class="bg-ehDark border border-ehBorder rounded-2xl p-5 flex items-start gap-4 hover:border-white/30 transition-colors">
+                                <div class="w-12 h-12 rounded-xl bg-[#001e36] text-[#31a8ff] border border-[#31a8ff]/40 font-black flex items-center justify-center text-lg flex-shrink-0">
+                                    Ps
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Adobe Photoshop</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Retoque fotográfico, fotomontajes, miniaturas y piezas publicitarias.</p>
+                                </div>
+                            </div>
+
+                            <!-- Canva Pro -->
+                            <div class="bg-ehDark border border-ehBorder rounded-2xl p-5 flex items-start gap-4 hover:border-white/30 transition-colors">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-400 to-purple-600 text-white font-black flex items-center justify-center text-lg flex-shrink-0">
+                                    Cn
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Canva Pro</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Kits de marca, presentaciones corporativas y plantillas escalables.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. SECCIÓN DE CONTACTO (FORMULARIO + WHATSAPP + FIVERR)
+    ====================================================================== -->
+    <section id="contacto" class="py-20 lg:py-28 bg-ehCharcoal border-t border-ehBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Información y canales directos -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gray-400">Hablemos hoy</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">
+                            ¿Listo para llevar tu contenido al siguiente nivel?
+                        </h2>
+                        <p class="text-gray-400 text-base leading-relaxed mb-8">
+                            Cuéntanos tu idea sin compromiso. Te responderemos a la brevedad con una propuesta adaptada a lo que tu marca necesita.
+                        </p>
+
+                        <!-- Botones Directos: WhatsApp y Fiverr -->
+                        <div class="space-y-4">
+                            <a href="https://wa.me/51999999999?text=Hola%20Emiliano,%20vengo%20de%20la%20web%20de%20EH%20Marketing%20Digital%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="w-full p-4 rounded-2xl bg-[#25D366]/10 border border-[#25D366]/40 hover:bg-[#25D366]/20 transition-all flex items-center justify-between group">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 rounded-xl bg-[#25D366] text-ehDark flex items-center justify-center text-2xl">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Escribir por WhatsApp</p>
+                                        <p class="text-xs text-gray-300">Respuesta rápida y trato directo</p>
+                                    </div>
+                                </div>
+                                <i class="fas fa-arrow-up-right-from-square text-gray-400 group-hover:text-white transition-colors"></i>
+                            </a>
+
+                            <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer" class="w-full p-4 rounded-2xl bg-[#1dbf73]/10 border border-[#1dbf73]/40 hover:bg-[#1dbf73]/20 transition-all flex items-center justify-between group">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 rounded-xl bg-[#1dbf73] text-ehDark font-black flex items-center justify-center text-xl">
+                                        fi
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Contratar vía Fiverr</p>
+                                        <p class="text-xs text-gray-300">Pagos protegidos y pedidos internacionales</p>
+                                    </div>
+                                </div>
+                                <i class="fas fa-arrow-up-right-from-square text-gray-400 group-hover:text-white transition-colors"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-ehBorder text-sm text-gray-400">
+                        <p><strong class="text-white">Horario de atención:</strong> Lunes a Sábado, 9:00 AM – 8:00 PM (GMT-5)</p>
+                    </div>
+                </div>
+
+                <!-- Formulario de Contacto Funcional -->
+                <div class="lg:col-span-7">
+                    <div class="bg-ehDark border border-ehBorder rounded-3xl p-6 sm:p-10 shadow-xl">
+                        <h3 class="text-xl font-bold text-white mb-6">Envíanos los detalles de tu proyecto</h3>
+                        
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="nombre" class="block text-sm font-medium text-gray-300 mb-2">Tu Nombre o Marca *</label>
+                                    <input type="text" id="nombre" name="nombre" required placeholder="Ej. Carlos Mendoza" class="w-full px-4 py-3.5 rounded-xl bg-ehCharcoal border border-ehBorder text-white placeholder-gray-500 focus:outline-none focus:border-white transition-colors">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Correo Electrónico *</label>
+                                    <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com" class="w-full px-4 py-3.5 rounded-xl bg-ehCharcoal border border-ehBorder text-white placeholder-gray-500 focus:outline-none focus:border-white transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="servicio" class="block text-sm font-medium text-gray-300 mb-2">Servicio que necesitas *</label>
+                                <select id="servicio" name="servicio" class="w-full px-4 py-3.5 rounded-xl bg-ehCharcoal border border-ehBorder text-white focus:outline-none focus:border-white transition-colors">
+                                    <option value="Edición de Video (Reels / TikTok / YouTube)">Edición de Video (Reels / TikTok / YouTube)</option>
+                                    <option value="Diseño Gráfico y Branding">Diseño Gráfico y Branding</option>
+                                    <option value="Marketing Digital y Contenido para Redes">Marketing Digital y Contenido para Redes</option>
+                                    <option value="Paquete Completo (Video + Diseño)">Paquete Completo (Video + Diseño)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="mensaje" class="block text-sm font-medium text-gray-300 mb-2">Cuéntanos sobre tu idea *</label>
+                                <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Describe brevemente qué tipo de videos, diseños o campaña buscas..." class="w-full px-4 py-3.5 rounded-xl bg-ehCharcoal border border-ehBorder text-white placeholder-gray-500 focus:outline-none focus:border-white transition-colors"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-white text-ehDark font-bold text-base hover:bg-gray-200 transition-all flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Enviar Solicitud</span>
+                            </button>
+                        </form>
+
+                        <!-- Caja de Confirmación (Reemplaza alert()) -->
+                        <div id="form-feedback" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-200">
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-circle-check text-emerald-400 text-xl mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-bold text-white">¡Mensaje enviado con éxito!</h4>
+                                    <p id="feedback-text" class="text-sm mt-1 text-gray-300"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER CON LOGOTIPO OFICIAL SVG
+    ====================================================================== -->
+    <footer class="bg-ehDark border-t border-ehBorder py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                
+                <!-- Logotipo SVG en Footer -->
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 flex-shrink-0">
+                        <svg viewBox="0 0 320 260" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M 145 36 A 92 92 0 1 0 232 162" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M 218 68 A 92 92 0 0 1 236 145" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M 146 66 C 142 52, 148 44, 162 43 L 168 35 C 171 31, 185 31, 189 35 L 196 42 C 210 43, 217 48, 216 64" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="182" cy="59" r="18" stroke="#FFFFFF" stroke-width="4.5"/>
+                            <circle cx="182" cy="59" r="11" fill="#FFFFFF"/>
+                            <path d="M 196 48 A 19 19 0 0 1 195 72" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M 88 86 C 108 82, 145 84, 166 88 C 162 94, 152 96, 134 95 C 122 95, 114 96, 112 104 L 106 130 C 122 129, 136 128, 146 125 C 144 133, 136 137, 122 137 L 104 138 L 97 168 C 115 169, 136 167, 152 161 C 148 171, 136 177, 112 177 C 94 177, 80 175, 74 172 C 80 168, 84 162, 87 148 L 98 100 C 100 92, 95 89, 88 86 Z" fill="#FFFFFF"/>
+                            <path d="M 164 114 C 170 112, 176 115, 174 124 L 166 150 C 180 146, 196 139, 208 131 L 214 113 C 217 105, 224 104, 227 108 C 224 114, 221 122, 217 136 L 208 166 C 206 173, 211 176, 218 175 C 212 181, 201 182, 196 176 C 194 172, 196 165, 199 154 L 204 140 C 190 148, 175 154, 163 158 L 157 177 C 154 184, 146 185, 143 181 C 147 175, 150 167, 153 155 L 163 123 C 165 118, 163 116, 164 114 Z" fill="#FFFFFF"/>
+                            <path d="M 134 218 Q 152 204, 168 206 Q 174 195, 186 198 Q 194 190, 206 196 Q 216 192, 224 199 Q 233 196, 236 205" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <text x="152" y="232" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4">Marketing Digital</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white text-lg">EH Marketing Digital</p>
+                        <p class="text-xs text-gray-400">Diseño Audiovisual, Branding y Estrategia Digital</p>
+                    </div>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-ehCharcoal border border-ehBorder flex items-center justify-center text-gray-300 hover:text-white hover:border-white transition-all">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-10 h-10 rounded-full bg-ehCharcoal border border-ehBorder flex items-center justify-center text-gray-300 hover:text-white hover:border-white transition-all">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 rounded-full bg-ehCharcoal border border-ehBorder flex items-center justify-center text-gray-300 hover:text-white hover:border-white transition-all">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" class="px-4 h-10 rounded-full bg-ehCharcoal border border-ehBorder flex items-center justify-center text-xs font-bold text-gray-300 hover:text-white hover:border-white transition-all">
+                        Fiverr
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-8 border-t border-ehBorder/60 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+                <p>&copy; 2026 EH Marketing Digital — Emiliano Eguiza. Todos los derechos reservados.</p>
+                <p>Hecho con creatividad y precisión audiovisual.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         MODAL DE VISTA PREVIA DE PROYECTOS (PORTAFOLIO)
+    ====================================================================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-ehCharcoal border border-ehBorder rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl transform transition-all">
+            <div class="relative h-64 sm:h-80 bg-ehDark">
+                <img id="modal-img" src="" alt="Vista previa del proyecto" class="w-full h-full object-cover">
+                <button id="close-modal-btn" type="button" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/70 text-white hover:bg-white hover:text-ehDark flex items-center justify-center transition-colors" aria-label="Cerrar vista previa">
+                    <i class="fas fa-times"></i>
+                </button>
+                <span id="modal-category" class="absolute bottom-4 left-4 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-ehDark"></span>
+            </div>
+            <div class="p-6 sm:p-8">
+                <h3 id="modal-title" class="text-2xl font-bold text-white mb-2"></h3>
+                <p id="modal-desc" class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6"></p>
+                
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-ehBorder">
+                    <div id="modal-tools" class="flex flex-wrap gap-2"></div>
+                    <a href="#contacto" id="modal-cta" class="px-6 py-3 rounded-xl bg-white text-ehDark font-bold text-sm hover:bg-gray-200 transition-colors">
+                        Quiero algo similar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LÓGICA JAVASCRIPT INTERACTIVA
+    ====================================================================== -->
+    <script>
+        // Datos de ejemplo para el Portafolio de EH Marketing Digital
+        const projectsData = [
+            {
+                id: 1,
+                title: "Edición Dinámica para Reels & TikTok",
+                category: "video",
+                categoryLabel: "Video",
+                image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80",
+                fallback: "https://placehold.co/800x500/1b1b1b/ffffff?text=Edicion+de+Video+Reels",
+                description: "Serie de videos verticales con cortes rítmicos, subtítulos animados de alta retención, efectos sonoros envolventes y etalonaje profesional para marca personal.",
+                tools: ["CapCut Pro", "Adobe Premiere"]
+            },
+            {
+                id: 2,
+                title: "Identidad Visual & Rebranding Minimalista",
+                category: "diseno",
+                categoryLabel: "Diseño",
+                image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80",
+                fallback: "https://placehold.co/800x500/1b1b1b/ffffff?text=Identidad+Visual+Branding",
+                description: "Creación de logotipo monocromático, paleta de colores corporativa y kit de plantillas editables para redes sociales con estética moderna y elegante.",
+                tools: ["Adobe Photoshop", "Canva Pro"]
+            },
+            {
+                id: 3,
+                title: "Campaña de Lanzamiento en Instagram",
+                category: "marketing",
+                categoryLabel: "Marketing",
+                image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80",
+                fallback: "https://placehold.co/800x500/1b1b1b/ffffff?text=Campana+Marketing+Digital",
+                description: "Diseño de carruseles educativos, historias interactivas y anuncios visuales optimizados para aumentar el CTR y la conversión de seguidores en clientes.",
+                tools: ["Canva Pro", "Photoshop", "Meta Ads"]
+            },
+            {
+                id: 4,
+                title: "Miniaturas (Thumbnails) de Alto Impacto",
+                category: "diseno",
+                categoryLabel: "Diseño",
+                image: "https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=800&q=80",
+                fallback: "https://placehold.co/800x500/1b1b1b/ffffff?text=Miniaturas+YouTube",
+                description: "Fotomontajes expresivos con iluminación dramática, contraste limpio y tipografía legible diseñados para multiplicar los clics en canales de YouTube.",
+                tools: ["Adobe Photoshop"]
+            },
+            {
+                id: 5,
+                title: "Spot Promocional para Emprendimiento",
+                category: "video",
+                categoryLabel: "Video",
+                image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=80",
+                fallback: "https://placehold.co/800x500/1b1b1b/ffffff?text=Spot+Promocional+Video",
+                description: "Video comercial de 45 segundos combinando tomas de producto, transiciones fluidas, música licenciada y llamados a la acción claros.",
+                tools: ["Adobe Premiere", "CapCut Pro"]
+            },
+            {
+                id: 6,
+                title: "Estrategia Visual y Grid Corporativo",
+                category: "marketing",
+                categoryLabel: "Marketing",
+                image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+                fallback: "https://placehold.co/800x500/1b1b1b/ffffff?text=Estrategia+Redes+Sociales",
+                description: "Planificación estética de feed mensual con coherencia tipográfica, pilares de contenido de valor y creatividades listas para pauta digital.",
+                tools: ["Canva Pro", "Adobe Photoshop"]
+            }
+        ];
+
+        // Inicialización cuando el DOM está listo
+        document.addEventListener('DOMContentLoaded', () => {
+            const portfolioGrid = document.getElementById('portfolio-grid');
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            // 1. Renderizar tarjetas de portafolio
+            function renderProjects(filter = 'all') {
+                portfolioGrid.innerHTML = '';
+                const filtered = filter === 'all' 
+                    ? projectsData 
+                    : projectsData.filter(p => p.category === filter);
+
+                filtered.forEach(project => {
+                    const card = document.createElement('div');
+                    card.className = 'group bg-ehDark border border-ehBorder rounded-3xl overflow-hidden hover:border-white/40 transition-all duration-300 cursor-pointer flex flex-col';
+                    card.innerHTML = `
+                        <div class="relative h-56 overflow-hidden bg-ehCharcoal">
+                            <img src="${project.image}" onerror="this.onerror=null;this.src='${project.fallback}';" alt="${project.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-ehDark via-transparent to-transparent opacity-80"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-ehDark/90 text-white border border-ehBorder">
+                                ${project.categoryLabel}
+                            </span>
+                            <div class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white text-ehDark flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <i class="fas fa-expand text-sm"></i>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2 group-hover:text-gray-200">${project.title}</h3>
+                                <p class="text-sm text-gray-400 line-clamp-2 mb-4">${project.description}</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-3 border-t border-ehBorder/60">
+                                ${project.tools.map(t => `<span class="text-xs px-2.5 py-1 rounded-lg bg-ehCharcoal text-gray-300">${t}</span>`).join('')}
+                            </div>
+                        </div>
+                    `;
+                    card.addEventListener('click', () => openProjectModal(project));
+                    portfolioGrid.appendChild(card);
+                });
+            }
+
+            renderProjects();
+
+            // 2. Filtros de portafolio
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-white', 'text-ehDark');
+                        b.classList.add('bg-ehDark', 'text-gray-300', 'border', 'border-ehBorder');
+                    });
+                    btn.classList.remove('bg-ehDark', 'text-gray-300', 'border', 'border-ehBorder');
+                    btn.classList.add('bg-white', 'text-ehDark');
+                    renderProjects(btn.dataset.filter);
+                });
+            });
+
+            // 3. Control del Modal de Proyecto
+            const modal = document.getElementById('project-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+            const modalCta = document.getElementById('modal-cta');
+
+            function openProjectModal(project) {
+                const modalImg = document.getElementById('modal-img');
+                modalImg.src = project.image;
+                modalImg.onerror = function() { this.src = project.fallback; };
+                document.getElementById('modal-category').textContent = project.categoryLabel;
+                document.getElementById('modal-title').textContent = project.title;
+                document.getElementById('modal-desc').textContent = project.description;
+                
+                const toolsContainer = document.getElementById('modal-tools');
+                toolsContainer.innerHTML = project.tools.map(tool => 
+                    `<span class="px-3 py-1 rounded-lg bg-ehDark border border-ehBorder text-xs text-gray-300">${tool}</span>`
+                ).join('');
+
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeProjectModal() {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+
+            closeModalBtn.addEventListener('click', closeProjectModal);
+            modalCta.addEventListener('click', closeProjectModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeProjectModal();
+            });
+
+            // 4. Menú Móvil
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 5. Formulario de Contacto con Confirmación Visual (sin alert())
+            const contactForm = document.getElementById('contact-form');
+            const formFeedback = document.getElementById('form-feedback');
+            const feedbackText = document.getElementById('feedback-text');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                try {
+                    const nombre = document.getElementById('nombre').value.trim();
+                    const servicio = document.getElementById('servicio').value;
+                    
+                    feedbackText.textContent = `Gracias, ${nombre}. Hemos recibido tu solicitud sobre "${servicio}". Emiliano se pondrá en contacto contigo muy pronto.`;
+                    formFeedback.classList.remove('hidden');
+                    contactForm.reset();
+                } catch (error) {
+                    console.error('Error al procesar el formulario:', error);
+                }
+            });
+        });
+
+        // Preseleccionar servicio al hacer clic desde una tarjeta de servicios
+        function selectServiceInForm(serviceName) {
+            const selectEl = document.getElementById('servicio');
+            if (selectEl) {
+                selectEl.value = serviceName;
+            }
+        }
+    </script>
+</body>
+</html>
